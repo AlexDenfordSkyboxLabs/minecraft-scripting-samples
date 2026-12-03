@@ -23,8 +23,8 @@
   },
   "dependencies": {
     "@minecraft/math": "^2.2.7",
-    "@minecraft/server": "beta",
-    "@minecraft/server-editor": "beta",
+    "@minecraft/server": "^2.12.0-beta.1.26.66-stable",
+    "@minecraft/server-editor": "0.1.0-beta.1.20.20-preview.20",
     "@minecraft/vanilla-data": "^1.21.90"
   }
 }
