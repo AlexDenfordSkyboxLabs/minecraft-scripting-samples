@@ -1,0 +1,9 @@
+{
+    "name": "Dye Brush",
+    "target_name": "dye-brush",
+    "short_description": "Paint entities a different color",
+    "string_prefix": "sample.dyebrush",
+    "entry_point": "registerDyeBrushExtension",
+    "assets": ["**/dye*.{png,jpg,jpeg}"],
+    "sort_order": 10
+}

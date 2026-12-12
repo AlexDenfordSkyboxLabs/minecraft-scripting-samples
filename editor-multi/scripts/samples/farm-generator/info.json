@@ -1,0 +1,9 @@
+{
+    "name": "Farm Generator",
+    "target_name": "farm-generator",
+    "short_description": "Click to create a whole field of crops & animals",
+    "string_prefix": "sample.farmgenerator",
+    "entry_point": "registerFarmGeneratorExtension",
+    "assets": ["**/farm*.{png,jpg,jpeg}"],
+    "sort_order": 10
+}

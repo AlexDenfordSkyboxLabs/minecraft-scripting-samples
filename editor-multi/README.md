@@ -12,7 +12,8 @@ products:
 
 # Minecraft Editor Multiple Plugin Gallery
 
-This sample contains many code snippets that show how you can manipulate basic Minecraft behaviors. Based on https://github.com/Mojang/minecraft-editor-extension-starter-kit.
+This sample contains several examples of different Editor plugins and extensions. Inside [samples](https://github.com/microsoft/minecraft-scripting-samples/blob/main/editor-multi/scripts/samples) you will be find a set of extension samples. Each sample contains the extension code, README file and any required associated assets.
+Based on https://github.com/Mojang/minecraft-editor-extension-starter-kit.
 
 ## Prerequisites
 
@@ -44,7 +45,7 @@ Visit the [Visual Studio Code website](https://code.visualstudio.com) and instal
 
 ### Chapter 2. Let's test the parts of our project
 
-Within the root folder (howto-gallery) of this sample, run this command:
+Within the root folder (editor-multi) of this sample, run this command:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
@@ -64,6 +65,6 @@ npm run mcaddon
 
 ## Manifest
 
-- [just.config.ts](https://github.com/microsoft/minecraft-scripting-samples/blob/main/howto-gallery/just.config.ts): This file contains build instructions for just-scripts, for building out TypeScript code.
-- [scripts](https://github.com/microsoft/minecraft-scripting-samples/blob/main/howto-gallery/scripts): This contains Editor Plugin TypeScript files, that will be compiled and built into your projects.
-- [behavior_packs](https://github.com/microsoft/minecraft-scripting-samples/blob/main/howto-gallery/behavior_packs): This contains resources and JSON files that define your behavior pack.
+- [just.config.ts](https://github.com/microsoft/minecraft-scripting-samples/blob/main/editor-multi/just.config.ts): This file contains build instructions for just-scripts, for building out TypeScript code.
+- [scripts](https://github.com/microsoft/minecraft-scripting-samples/blob/main/editor-multi/scripts): This contains Editor Plugin TypeScript files, that will be compiled and built into your projects.
+- [behavior_packs](https://github.com/microsoft/minecraft-scripting-samples/blob/main/editor-multi/behavior_packs): This contains resources and JSON files that define your behavior pack.

@@ -1,0 +1,9 @@
+{
+    "name": "Minimal",
+    "target_name": "minimal",
+    "short_description": "A very minimal example extension",
+    "string_prefix": "sample.minimal",
+    "entry_point": "registerMinimalExtension",
+    "assets": [],
+    "sort_order": 2
+}

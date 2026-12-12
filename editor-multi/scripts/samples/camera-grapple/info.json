@@ -1,0 +1,9 @@
+{
+    "name": "Camera Grapple",
+    "target_name": "camera-grapple",
+    "short_description": "A client side camera based grapple",
+    "string_prefix": "sample.cameragrapple",
+    "entry_point": "registerCameraGrapple",
+    "assets": [],
+    "sort_order": 10
+}

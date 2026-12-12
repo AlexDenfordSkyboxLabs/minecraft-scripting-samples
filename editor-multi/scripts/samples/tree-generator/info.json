@@ -1,0 +1,9 @@
+{
+    "name": "Tree Generator",
+    "target_name": "tree-generator",
+    "short_description": "Generate whole trees from a single click",
+    "string_prefix": "sample.treegenerator",
+    "entry_point": "registerTreeGeneratorExtension",
+    "assets": ["**/tree*.{png,jpg,jpeg}"],
+    "sort_order": 10
+}

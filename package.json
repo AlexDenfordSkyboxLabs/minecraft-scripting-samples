@@ -9,25 +9,25 @@
     },
     "overrides": {
         "@minecraft/server-admin@1.0.0-beta.1.21.100-preview.22": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         },
         "@minecraft/server-gametest@1.0.0-beta.1.21.100-preview.22": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         },
         "@minecraft/server-net@1.0.0-beta.1.21.100-preview.22": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         },
         "@minecraft/server-ui@2.1.0-beta.1.21.100-preview.22": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         },
         "@minecraft/server-editor@0.1.0-beta.1.21.60-preview.25": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         },
         "@minecraft/server-ui@1.4.0-beta.1.21.60-preview.25": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         },
         "@minecraft/server-gametest@1.0.0-beta.1.21.60-preview.25": {
-            "@minecraft/server": "2.14.0-beta.1.27.0-preview.20"
+            "@minecraft/server": "2.13.0-beta.1.26.70-stable"
         }
     },
     "devDependencies": {

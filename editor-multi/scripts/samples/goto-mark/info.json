@@ -1,0 +1,9 @@
+{
+    "name": "Goto Mark",
+    "target_name": "goto-mark",
+    "short_description": "Store world locations and teleport to them",
+    "string_prefix": "sample.gotomark",
+    "entry_point": "registerGotoMarkExtension",
+    "assets": ["**/goto*.{png,jpg,jpeg}"],
+    "sort_order": 10
+}

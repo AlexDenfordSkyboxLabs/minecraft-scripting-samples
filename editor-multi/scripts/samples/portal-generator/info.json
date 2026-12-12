@@ -1,0 +1,9 @@
+{
+    "name": "Portal Generator",
+    "target_name": "portal-generator",
+    "short_description": "Generate Ender & Nether portals with a click",
+    "string_prefix": "sample.portalgenerator",
+    "entry_point": "registerPortalGeneratorExtension",
+    "assets": ["**/portal*.{png,jpg,jpeg}"],
+    "sort_order": 10
+}

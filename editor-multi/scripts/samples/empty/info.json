@@ -1,0 +1,9 @@
+{
+    "name": "Empty",
+    "target_name": "empty",
+    "short_description": "An empty framework for creating new extensions",
+    "string_prefix": "sample.empty",
+    "entry_point": "registerEmptyExtension",
+    "assets": [],
+    "sort_order": 1
+}
