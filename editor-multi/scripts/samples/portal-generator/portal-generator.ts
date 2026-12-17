@@ -406,7 +406,7 @@ class NetherPortal implements IPortalGenerator {
             // We must fill the portals as it must have the axis set while setting the type
             // or the engine will destroy the block and the scripting API wont allow both in one operation
             me.dimension.runCommand(
-                `FILL ${from.x} ${from.y} ${from.z} ${to.x} ${to.y} ${to.z} portal ["portal_axis":"${ori}"]`
+                `FILL ${from.x} ${from.y} ${from.z} ${to.x} ${to.y} ${to.z} portal ["portal_axis"="${ori}"]`
             );
         }
 
